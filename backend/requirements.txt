@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+supabase
+python-dotenv
+sentence-transformers
+transformers
+torch
+opencv-python
+pytesseract
+pdf2image
+openai
+pillow
+pymupdf
